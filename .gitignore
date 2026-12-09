@@ -1,0 +1,9 @@
+# Binaries
+itinerary
+walkie_talkie
+suitcase
+expenses
+*.o
+
+# Editor
+.vscode/
